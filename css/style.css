@@ -1922,4 +1922,159 @@ body.is-portfolio-routed #page > hr {
   display: none;
 }
 
+/* Unified tab canvas */
+body,
+#page,
+#fh5co-about,
+#fh5co-resume,
+#blog,
+.fh5co-bg-dark {
+  background: var(--midnight) !important;
+}
+
+#fh5co-about .fh5co-heading h2,
+#fh5co-resume .fh5co-heading h2,
+#blog .fh5co-heading h2,
+.fh5co-bg-dark .fh5co-heading h2 {
+  color: #f4f8fc !important;
+}
+
+#fh5co-about .fh5co-heading p,
+#fh5co-resume .fh5co-heading p,
+#blog .fh5co-heading p {
+  color: #a9b9cc;
+}
+
+#fh5co-about p[style] {
+  color: #a9b9cc !important;
+}
+
+/* Azure Career Journey */
+#fh5co-resume {
+  padding: 100px 0;
+}
+
+#fh5co-resume .career-kicker {
+  display: block;
+  margin-bottom: 12px;
+  color: var(--azure);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 3px;
+}
+
+#fh5co-resume .career-intro {
+  max-width: 680px;
+  margin: 18px auto 0;
+  color: #a9b9cc;
+  font-size: 17px;
+}
+
+.career-overview {
+  margin: 20px -10px 50px;
+}
+
+.career-overview > div {
+  padding: 10px;
+}
+
+.career-stat {
+  min-height: 122px;
+  padding: 24px 26px;
+  border: 1px solid rgba(34, 183, 255, .18);
+  border-radius: 16px;
+  background: linear-gradient(145deg, rgba(13, 28, 48, .98), rgba(12, 39, 67, .86));
+  box-shadow: 0 16px 35px rgba(0, 0, 0, .2);
+}
+
+.career-stat strong,
+.career-stat span {
+  display: block;
+}
+
+.career-stat strong {
+  color: #f4f8fc;
+  font-size: 26px;
+  line-height: 1.2;
+}
+
+.career-stat span {
+  margin-top: 8px;
+  color: #8ea4bb;
+  font-size: 12px;
+  letter-spacing: .7px;
+  text-transform: uppercase;
+}
+
+#fh5co-resume .timeline:before {
+  background: linear-gradient(var(--azure), var(--violet));
+  box-shadow: 0 0 16px rgba(34, 183, 255, .35);
+}
+
+#fh5co-resume .timeline .timeline-heading > div h3 {
+  background: linear-gradient(135deg, #123c63, #292253);
+  border-color: rgba(34, 183, 255, .36);
+  color: #f4f8fc;
+}
+
+#fh5co-resume .timeline > li > .timeline-panel {
+  border: 1px solid rgba(139, 114, 255, .18);
+  background: linear-gradient(145deg, rgba(13, 28, 48, .98), rgba(10, 28, 49, .92));
+  box-shadow: 0 18px 42px rgba(0, 0, 0, .22);
+}
+
+#fh5co-resume .timeline-title,
+#fh5co-resume .timeline-panel h3,
+#fh5co-resume .timeline-panel h4 {
+  color: #f4f8fc;
+}
+
+#fh5co-resume .timeline-body,
+#fh5co-resume .timeline-body p,
+#fh5co-resume .timeline-body li {
+  color: #a9b9cc;
+}
+
+#fh5co-resume .timeline-body li::marker {
+  color: var(--azure);
+}
+
+#fh5co-resume .company {
+  color: var(--azure);
+}
+
+#fh5co-resume .timeline > li > .timeline-badge {
+  border-color: var(--midnight);
+}
+
+#fh5co-resume > .container > .animate-box:last-child h4 {
+  color: #f4f8fc;
+}
+
+#blog .single-news,
+#fh5co-about .info {
+  background: #0d1c30;
+  border-color: rgba(34, 183, 255, .14);
+}
+
+#blog .single-news .news-body h2 a,
+#blog .single-news .news-body p,
+#fh5co-about .info li .second-block {
+  color: #a9b9cc;
+}
+
+#blog .single-news .news-body h2 a:hover {
+  color: var(--azure);
+}
+
+@media screen and (max-width: 768px) {
+  #fh5co-resume {
+    padding: 72px 0;
+  }
+
+  .career-overview {
+    margin-bottom: 30px;
+  }
+}
+
 /* # sourceMappingURL=style.css.map  */
