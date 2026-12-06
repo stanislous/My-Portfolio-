@@ -9,6 +9,11 @@ function main() {
           =============================================== */ 
     
           $('a.page-scroll').click(function() {
+            if ($(this).hasClass('portfolio-nav-link')) {
+              window.location.hash = this.hash;
+              return false;
+            }
+
             if (location.pathname.replace(/^\//,'') == this.pathname.replace(/^\//,'') && location.hostname == this.hostname) {
               var target = $(this.hash);
               target = target.length ? target : $('[name=' + this.hash.slice(1) +']');
