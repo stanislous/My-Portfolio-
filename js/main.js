@@ -162,6 +162,7 @@
 		};
 
 		window.addEventListener('hashchange', activateView);
+		document.addEventListener('portfolio:loaded', activateView);
 		activateView();
 	};
 

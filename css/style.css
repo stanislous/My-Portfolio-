@@ -2077,4 +2077,74 @@ body,
   }
 }
 
+/* Azure Solution Gallery */
+#fh5co-work .projects-kicker {
+  display: block;
+  margin-bottom: 12px;
+  color: var(--azure);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 3px;
+}
+
+#fh5co-work .projects-intro {
+  max-width: 660px;
+  margin: 18px auto 0;
+  color: #a9b9cc;
+  font-size: 17px;
+}
+
+#fh5co-work .col-padding {
+  padding: 9px !important;
+}
+
+#fh5co-work .work {
+  height: 290px;
+  border: 1px solid rgba(34, 183, 255, .18);
+  border-radius: 16px;
+  box-shadow: 0 16px 36px rgba(0, 0, 0, .25);
+}
+
+#fh5co-work .work.project-featured {
+  height: 360px;
+  border-color: rgba(34, 183, 255, .56);
+  box-shadow: 0 0 0 1px rgba(34, 183, 255, .12), 0 22px 50px rgba(0, 0, 0, .34);
+}
+
+#fh5co-work .work:after {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent 35%, rgba(7, 17, 31, .7));
+  content: "";
+  pointer-events: none;
+}
+
+#fh5co-work .work .desc {
+  position: relative;
+  z-index: 1;
+  background: linear-gradient(180deg, rgba(7, 17, 31, .72), rgba(7, 17, 31, .98));
+}
+
+#fh5co-work .work .desc h3 {
+  letter-spacing: .2px;
+}
+
+#fh5co-work .work .desc span {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 5px 10px;
+  border: 1px solid rgba(34, 183, 255, .3);
+  border-radius: 999px;
+  background: rgba(34, 183, 255, .1);
+  font-size: 11px;
+  letter-spacing: .3px;
+}
+
+@media screen and (max-width: 768px) {
+  #fh5co-work .work,
+  #fh5co-work .work.project-featured {
+    height: 320px;
+  }
+}
+
 /* # sourceMappingURL=style.css.map  */
