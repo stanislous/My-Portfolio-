@@ -62,7 +62,7 @@ body {
 
 #menu a.navbar-brand:hover {
 	font-size: 22px;
-	color: #009859;
+  color: #22b7ff;
 	font-weight: 700;
 }
 
@@ -1553,6 +1553,218 @@ input[type="text"] {
   border-color: rgba(34, 183, 255, .42);
   box-shadow: 0 0 0 1px rgba(34, 183, 255, .1), 0 24px 60px rgba(7, 34, 67, .22);
 }
+
+.medium-feed {
+  margin-top: 8px;
+  margin-bottom: 18px;
+}
+
+.medium-feed-card {
+  min-height: 520px !important;
+  border-color: rgba(34, 183, 255, .3) !important;
+}
+
+.medium-feed-card .news-body .btn {
+  margin-top: 18px !important;
+}
+
+.medium-feed {
+  display: block;
+  margin: 8px 0 24px;
+}
+
+.medium-feed-status {
+  padding: 28px;
+  border: 1px solid rgba(34, 183, 255, .18);
+  border-radius: 16px;
+  background: rgba(13, 31, 53, .72);
+  color: #a9b9cc;
+  text-align: center;
+}
+
+.medium-feed-status a {
+  color: #8bdcff;
+  font-weight: 700;
+}
+
+.medium-featured-column,
+.medium-article-grid {
+  min-width: 0;
+}
+
+.medium-featured-column {
+  margin-bottom: 22px;
+}
+
+.medium-featured-column .medium-featured {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  min-height: 0 !important;
+}
+
+.medium-featured-column .medium-featured {
+  height: auto !important;
+}
+
+.medium-article-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.medium-article-grid .medium-feed-card {
+  min-height: 0 !important;
+  margin: 0;
+}
+
+.medium-feed-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.medium-feed-card .news-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+}
+
+.medium-article-grid {
+  align-items: stretch;
+}
+
+.medium-article-grid .medium-feed-card {
+  height: 100% !important;
+}
+
+.medium-feed-card .news-head img {
+  height: 220px;
+  object-fit: cover;
+}
+
+.medium-featured .news-head img {
+  height: 300px;
+}
+
+.medium-feed-card .news-body .btn,
+.latest-medium-post .news-body .btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  width: auto;
+  height: auto;
+  padding: 8px 14px;
+  border: 1px solid rgba(34, 183, 255, .65);
+  border-radius: 8px;
+  background: rgba(34, 183, 255, .08);
+  color: #8bdcff;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: .6px;
+  text-transform: uppercase;
+  line-height: 1.2;
+  box-shadow: none;
+}
+
+.medium-feed-card .news-body .btn {
+  align-self: flex-start;
+  margin-top: auto !important;
+}
+
+.writing-archive-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  margin: 0;
+}
+
+.writing-archive-grid > [class*="col-"] {
+  width: auto;
+  float: none;
+  padding: 0;
+}
+
+.writing-archive-grid .single-news {
+  display: flex;
+  height: 100% !important;
+  min-height: 0 !important;
+  margin: 0;
+  flex-direction: column;
+}
+
+.writing-archive-grid .news-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+}
+
+.writing-archive-grid .news-head img {
+  height: 220px;
+  object-fit: cover;
+}
+
+.writing-archive-grid .news-body .btn {
+  display: inline-flex;
+  align-items: center;
+  align-self: flex-start;
+  gap: 7px;
+  width: auto;
+  height: auto;
+  margin-top: auto !important;
+  padding: 8px 14px;
+  border: 1px solid rgba(34, 183, 255, .65);
+  border-radius: 8px;
+  background: rgba(34, 183, 255, .08);
+  color: #8bdcff;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: .6px;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+.writing-archive-grid .news-body .btn:hover {
+  background: #22b7ff;
+  border-color: #22b7ff;
+  color: #07111f;
+  transform: translateY(-2px);
+}
+
+.medium-feed-card .news-body .btn:hover,
+.latest-medium-post .news-body .btn:hover {
+  background: #22b7ff;
+  border-color: #22b7ff;
+  color: #07111f;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(34, 183, 255, .25);
+}
+
+.medium-feed .single-news,
+.medium-featured-column .medium-featured,
+.medium-article-grid .medium-feed-card {
+  height: auto !important;
+  min-height: 0 !important;
+  margin-top: 0 !important;
+}
+
+@media screen and (max-width: 768px) {
+  .medium-featured-column .medium-featured {
+    display: block;
+    min-height: 0 !important;
+  }
+
+  .medium-article-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .writing-archive-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .medium-featured .news-head img,
+  .medium-feed-card .news-head img {
+    height: 235px;
+  }
+}
 .blog img{
   width: 359px;
   height: 235px;
@@ -2004,7 +2216,28 @@ body.is-portfolio-routed[data-portfolio-view="writing"] #blog {
 }
 
 body.is-portfolio-routed[data-portfolio-view="projects"] #fh5co-work {
-  padding-top: 58px !important;
+  padding-top: 112px !important;
+}
+
+body.is-portfolio-routed[data-portfolio-view="about"] #fh5co-about {
+  min-height: 0;
+  box-sizing: border-box;
+}
+
+body.is-portfolio-routed[data-portfolio-view="about"] #portfolio-sections {
+  display: flex;
+  min-height: 100vh;
+  flex-direction: column;
+}
+
+body.is-portfolio-routed[data-portfolio-view="about"] #fh5co-about {
+  flex: 1 0 auto;
+  width: 100%;
+}
+
+body.is-portfolio-routed[data-portfolio-view="about"] #footer {
+  flex: 0 0 auto;
+  width: 100%;
 }
 
 body.is-portfolio-routed #page > hr {
@@ -2373,7 +2606,11 @@ body,
   }
 
   body.is-portfolio-routed[data-portfolio-view="projects"] #fh5co-work {
-    padding-top: 58px !important;
+    padding-top: 112px !important;
+  }
+
+  body.is-portfolio-routed[data-portfolio-view="about"] #fh5co-about {
+    min-height: 0;
   }
 
   #fh5co-resume .timeline {
@@ -2670,6 +2907,34 @@ body.is-portfolio-routed #page {
 #footer p {
   margin: 0;
   line-height: 1.4;
+}
+
+/* Home is an immersive, single-viewport landing screen. */
+body.is-portfolio-routed[data-portfolio-view="home"] {
+  height: 100vh;
+  overflow: hidden;
+}
+
+body.is-portfolio-routed[data-portfolio-view="home"] #page {
+  height: 100vh;
+  min-height: 0;
+  overflow: hidden;
+}
+
+body.is-portfolio-routed[data-portfolio-view="home"] #fh5co-header,
+body.is-portfolio-routed[data-portfolio-view="home"] .fh5co-cover,
+body.is-portfolio-routed[data-portfolio-view="home"] #fh5co-header .display-tc,
+body.is-portfolio-routed[data-portfolio-view="home"] .fh5co-cover .display-tc {
+  height: 100vh;
+  min-height: 0;
+}
+
+/* Remove the two decorative line accents from the Home hero. */
+body.is-portfolio-routed[data-portfolio-view="home"] #fh5co-header h2:before,
+body.is-portfolio-routed[data-portfolio-view="home"] #fh5co-header h2:after,
+body.is-portfolio-routed[data-portfolio-view="home"] #fh5co-header h3:before,
+body.is-portfolio-routed[data-portfolio-view="home"] #fh5co-header h3:after {
+  display: none !important;
 }
 
 /* # sourceMappingURL=style.css.map  */

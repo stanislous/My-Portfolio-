@@ -1,0 +1,72 @@
+[
+  {
+    "title": "Difference Between Task.WhenAll() vs Task.WaitAll() in C#",
+    "link": "https://medium.com/@stanislousvanderputt/difference-between-task-whenall-vs-task-waitall-in-c-ef7b1c3b5ce5?source=rss-66a1f4420ba8------2",
+    "publishedAt": "Sun, 14 Sep 2025 17:46:42 GMT",
+    "description": "When working with asynchronous programming in C#, two common methods you’ll encounter are Task.WhenAll() and Task.WaitAll() . Both are used when you want to run multiple tasks concurrently, but they behave very different...",
+    "image": "https://cdn-images-1.medium.com/max/1024/1*AU03CqOxzveCk3YhsQHAGQ.jpeg"
+  },
+  {
+    "title": "Building Effective .NET Middleware",
+    "link": "https://medium.com/@stanislousvanderputt/building-effective-net-middleware-9c654b24b8aa?source=rss-66a1f4420ba8------2",
+    "publishedAt": "Sat, 07 Sep 2024 10:31:17 GMT",
+    "description": "Building Effective .NET Middleware Middleware is fundamental in ASP.NET applications because it defines how requests are processed and responses are generated. The middleware pipeline is responsible for the entire lifecy...",
+    "image": "https://cdn-images-1.medium.com/max/1024/1*LkRpBEOu74Fnx7Fnx0Lq9g.jpeg"
+  },
+  {
+    "title": "Dependency Inversion VS Dependency Injection",
+    "link": "https://medium.com/@stanislousvanderputt/dependency-inversion-vs-dependency-injection-35e0bf47510a?source=rss-66a1f4420ba8------2",
+    "publishedAt": "Wed, 22 May 2024 17:50:58 GMT",
+    "description": "Want to build software that’s easy to change and test? Dependency Injection (DI) and Dependency Inversion Principle (DIP) are your secret weapons! They help you write code that’s flexible, like building blocks that can b...",
+    "image": "https://cdn-images-1.medium.com/max/1024/1*jN1XTjKB7kIE1_HRdU48Yw.jpeg"
+  },
+  {
+    "title": "Exploring JSON Web Tokens in-depth",
+    "link": "https://medium.com/@stanislousvanderputt/a-deep-dive-on-json-web-tokens-bf39c4bc81ba?source=rss-66a1f4420ba8------2",
+    "publishedAt": "Sat, 11 May 2024 17:22:53 GMT",
+    "description": "A JSON Web Token (JWT) is a compact, URL-safe means of representing claims securely between two parties. It’s commonly used for authentication and information exchange in web development. JWTs are often used for authenti...",
+    "image": "https://cdn-images-1.medium.com/max/512/1*wh1Or3FotWXTAzJOH1DhKQ.png"
+  },
+  {
+    "title": "Migrating Users from a Local Database to Azure AD B2C for Login via SPA Application | Adding…",
+    "link": "https://medium.com/@stanislousvanderputt/migrating-users-from-a-local-database-to-azure-ad-b2c-for-login-via-spa-application-adding-c85387000957?source=rss-66a1f4420ba8------2",
+    "publishedAt": "Wed, 17 Apr 2024 08:12:49 GMT",
+    "description": "Migrating Users from a Local Database to Azure AD B2C for Login via SPA Application | Adding Custom Roles This is a continuation of this blog — Migrating Users from a Local Database to Azure AD B2C for Login via SPA Appl...",
+    "image": "https://cdn-images-1.medium.com/max/1024/1*A9xlBQFBbIg47Y31WXIPFw.jpeg"
+  },
+  {
+    "title": "Migrating Users from a Local Database to Azure AD B2C for Login via SPA Application",
+    "link": "https://medium.com/@stanislousvanderputt/migrate-from-a-local-database-to-azure-ad-b2c-and-login-via-spa-application-ed8d189df13c?source=rss-66a1f4420ba8------2",
+    "publishedAt": "Thu, 11 Apr 2024 16:51:24 GMT",
+    "description": "In this article, I will discuss how to migrate your local identity provider to Azure AD B2C, including the migration of user accounts. I’ll explain the process of migrating existing user accounts, along with their passwo...",
+    "image": "https://cdn-images-1.medium.com/max/1024/1*Mm1mxlWCLFQ8tXFk3wvd2Q.jpeg"
+  },
+  {
+    "title": "Asynchronous Programming and Task Parallel Library for Responsive and Efficient Development (.NET)",
+    "link": "https://medium.com/@stanislousvanderputt/asynchronous-programming-and-task-parallel-library-for-responsive-and-efficient-development-net-ab2f280d9c1b?source=rss-66a1f4420ba8------2",
+    "publishedAt": "Thu, 28 Mar 2024 04:54:22 GMT",
+    "description": "In the fast-changing world of software development, it’s crucial for applications to respond quickly and work efficiently. Users expect apps to react instantly, even when handling complex tasks like sending network reque...",
+    "image": "https://cdn-images-1.medium.com/max/1024/1*rSie71CkqyRbRs1S_F7qog.jpeg"
+  },
+  {
+    "title": "Exploring Useful Features in C# 11",
+    "link": "https://medium.com/@stanislousvanderputt/exploring-useful-features-in-c-11-45db7248b7de?source=rss-66a1f4420ba8------2",
+    "publishedAt": "Sat, 16 Mar 2024 16:50:45 GMT",
+    "description": "C# 11 was released in 2022 as part of the .NET 7, bringing a host of new features and improvements. In this blog, we’ll explore some notable additions and improvements introduced in C# 11. Raw string literals Raw string ...",
+    "image": "https://cdn-images-1.medium.com/max/626/1*vJWNjpdSTiOzb5JkAZgx4g.jpeg"
+  },
+  {
+    "title": "Exploring Useful Features in C# 10",
+    "link": "https://medium.com/@stanislousvanderputt/exploring-useful-features-in-c-10-a7ba9caafc74?source=rss-66a1f4420ba8------2",
+    "publishedAt": "Wed, 06 Mar 2024 18:13:31 GMT",
+    "description": "C# 10 was released in 2021 as part of the .NET 6 , bringing a host of new features and improvements. In this blog, we’ll explore some notable additions and improvements introduced in C# 10. Record Type In C# 10, a record...",
+    "image": "https://cdn-images-1.medium.com/max/1024/1*_OiZZga54PlmxlXkbw7yFw.jpeg"
+  },
+  {
+    "title": "Token-Based Authentication in ASP.NET 8: A Deep Dive",
+    "link": "https://medium.com/@stanislousvanderputt/token-based-authentication-in-asp-net-core-8-a-deep-dive-3547a1c092f5?source=rss-66a1f4420ba8------2",
+    "publishedAt": "Thu, 29 Feb 2024 18:50:29 GMT",
+    "description": "In today’s world, secure authentication is crucial for protecting your web applications. Token-based authentication, a lightweight and flexible approach that utilizes JSON Web Tokens (JWTs) for user identification, plays...",
+    "image": "https://cdn-images-1.medium.com/max/626/1*7KJLoDgvd1FyKdwLhQo_2w.jpeg"
+  }
+]
