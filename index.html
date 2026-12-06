@@ -40,7 +40,7 @@
             <div class="navbar-header">
 
                 <hgroup>
-                    <a class="navbar-brand" href="index.html">SHEHAN VANDERPUTT</a>
+                    <a class="navbar-brand" href="#home">SHEHAN VANDERPUTT</a>
                     <h5 style="color:#009859;">FULL STACK DEVELOPER</h5>
                 </hgroup>
 
@@ -50,10 +50,22 @@
             <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
                 <ul class="nav navbar-nav navbar-right">
                     <li>
-                        <a href="tel:94711771327" class="page-scroll">(+94) 71-1771327</a>
+                        <a href="#home" class="page-scroll portfolio-nav-link">Home</a>
                     </li>
                     <li>
-                        <a href="mailto:stanislousvanderputt@gmail.com" class="page-scroll">stanislousvanderputt@gmail.com</a>
+                        <a href="#about" class="page-scroll portfolio-nav-link">About</a>
+                    </li>
+                    <li>
+                        <a href="#experience" class="page-scroll portfolio-nav-link">Experience</a>
+                    </li>
+                    <li>
+                        <a href="#projects" class="page-scroll portfolio-nav-link">Projects</a>
+                    </li>
+                    <li>
+                        <a href="#writing" class="page-scroll portfolio-nav-link">Writing</a>
+                    </li>
+                    <li>
+                        <a href="Shehan%20Vanderputt.pdf" target="_blank" rel="noopener noreferrer">Resume</a>
                     </li>
                 </ul>
             </div>
@@ -63,7 +75,7 @@
     </nav>
 
     <div id="page" >
-    <header id="fh5co-header" class="fh5co-cover js-fullheight" role="banner" style="background-image: url(images/cover_bg_3.jpg);"
+    <header id="fh5co-header" data-portfolio-page="home" class="fh5co-cover js-fullheight" role="banner" style="background-image: url(images/cover_bg_3.jpg);"
             data-stellar-background-ratio="0.5">
         <div class="overlay"></div>
         <canvas id="nokey" width="800" height="800" style="position: absolute; top: 0; left: 0;"></canvas>
@@ -125,7 +137,7 @@
         </div>
     </header>
     <!-- WHO AM I -->
-    <div id="fh5co-about" class="animate-box">
+    <div id="fh5co-about" data-portfolio-page="home about" class="animate-box">
         <div class="container">
             <div class="row">
                 <div class="col-md-8 col-md-offset-2 text-center fh5co-heading">
@@ -173,7 +185,7 @@
         </div>
     </div>
     <!-- MY RESUME -->
-    <div id="fh5co-resume" class="fh5co-bg-color">
+    <div id="fh5co-resume" data-portfolio-page="experience" class="fh5co-bg-color">
         <div class="container">
             <div class="row animate-box">
                 <div class="col-md-8 col-md-offset-2 text-center fh5co-heading">
@@ -539,7 +551,7 @@
     </div>
     <hr>
     <!-- LATESET POSTS -->
-    <div id="blog" class="blog section animate-box">
+    <div id="blog" data-portfolio-page="writing" class="blog section animate-box">
         <div class="container">
             <div class="row animate-box">
                 <div class="col-md-8 col-md-offset-2 text-center fh5co-heading">
@@ -717,7 +729,7 @@
     </div>
     <hr style="height: 0px;">
     <!-- RELATED WORK -->
-    <div id="fh5co-work" class="fh5co-bg-dark">
+    <div id="fh5co-work" data-portfolio-page="projects" class="fh5co-bg-dark">
         <div class="container">
             <div class="row animate-box">
                 <div class="col-md-8 col-md-offset-2 text-center fh5co-heading">
@@ -791,7 +803,7 @@
             </div>
         </div>
     </div>
-    <div id="footer">
+    <div id="footer" data-portfolio-page="all">
         <div class="container">
             <p>Owned by Shehan Vanderputt | Last Modified On April 22, 2026</p>
         </div>

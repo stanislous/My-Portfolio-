@@ -137,6 +137,34 @@
 		}, 2500);
 	};
 
+	// Present the existing sections as focused, shareable portfolio views.
+	// The content stays in one source of truth, while hashes provide tab-like
+	// navigation without duplicating the resume, projects, or articles.
+	var portfolioViews = function () {
+		var validViews = ['home', 'about', 'experience', 'projects', 'writing'];
+
+		var activateView = function () {
+			var requestedView = window.location.hash.replace('#', '').toLowerCase();
+			var view = validViews.indexOf(requestedView) > -1 ? requestedView : 'home';
+
+			document.body.classList.add('is-portfolio-routed');
+
+			document.querySelectorAll('[data-portfolio-page]').forEach(function (section) {
+				var pages = section.getAttribute('data-portfolio-page').split(' ');
+				section.classList.toggle('is-portfolio-active', pages.indexOf(view) > -1);
+			});
+
+			document.querySelectorAll('.portfolio-nav-link').forEach(function (link) {
+				link.classList.toggle('active', link.getAttribute('href') === '#' + view);
+			});
+
+			window.scrollTo(0, 0);
+		};
+
+		window.addEventListener('hashchange', activateView);
+		activateView();
+	};
+
 	// Zoom when Scrolling
 	$(window).scroll(function () {
 		var scroll = $(window).scrollTop();
@@ -148,6 +176,7 @@
 
 
 	$(function () {
+		portfolioViews();
 		contentWayPoint();
 		goToTop();
 		loaderPage();

@@ -1899,4 +1899,27 @@ a:focus,
   }
 }
 
+/* Hash-based portfolio tabs. This keeps the existing content in one source
+   while presenting each major section as a focused, shareable view. */
+body.is-portfolio-routed [data-portfolio-page] {
+  display: none !important;
+}
+
+body.is-portfolio-routed [data-portfolio-page].is-portfolio-active,
+body.is-portfolio-routed [data-portfolio-page~="all"] {
+  display: block !important;
+}
+
+body.is-portfolio-routed #fh5co-header.is-portfolio-active {
+  display: block !important;
+}
+
+body.is-portfolio-routed #menu .portfolio-nav-link.active {
+  color: var(--azure) !important;
+}
+
+body.is-portfolio-routed #page > hr {
+  display: none;
+}
+
 /* # sourceMappingURL=style.css.map  */
