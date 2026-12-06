@@ -143,11 +143,33 @@
 	var portfolioViews = function () {
 		var validViews = ['home', 'about', 'experience', 'projects', 'writing'];
 
+		var replayVisibleAnimations = function () {
+			var animationClasses = ['fadeIn', 'fadeInLeft', 'fadeInRight', 'fadeInUp', 'animated-fast', 'item-animate'];
+			var visibleItems = document.querySelectorAll('[data-portfolio-page].is-portfolio-active .animate-box');
+
+			Array.prototype.forEach.call(visibleItems, function (element, index) {
+				animationClasses.forEach(function (className) {
+					element.classList.remove(className);
+				});
+				element.style.opacity = '0';
+
+				setTimeout(function () {
+					var effect = element.getAttribute('data-animate-effect') || 'fadeInUp';
+					if (['fadeIn', 'fadeInLeft', 'fadeInRight'].indexOf(effect) === -1) {
+						effect = 'fadeInUp';
+					}
+					element.style.opacity = '';
+					element.classList.add(effect, 'animated-fast');
+				}, index * 90);
+			});
+		};
+
 		var activateView = function () {
 			var requestedView = window.location.hash.replace('#', '').toLowerCase();
 			var view = validViews.indexOf(requestedView) > -1 ? requestedView : 'home';
 
 			document.body.classList.add('is-portfolio-routed');
+			document.body.setAttribute('data-portfolio-view', view);
 
 			document.querySelectorAll('[data-portfolio-page]').forEach(function (section) {
 				var pages = section.getAttribute('data-portfolio-page').split(' ');
@@ -159,6 +181,7 @@
 			});
 
 			window.scrollTo(0, 0);
+			replayVisibleAnimations();
 		};
 
 		window.addEventListener('hashchange', activateView);
